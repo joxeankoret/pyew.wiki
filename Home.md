@@ -4,7 +4,7 @@ Pyew have been successfully used in big malware analysis systems since almost 4 
 
 See some [usage examples](UsageExample.md), example [batch](BatchExample.md) scripts or a [tool](GCluster.md) to compare and group programs (PE and ELF) using the API provided by Pyew.
 
-NOTE: It's highly recommended to always use the Mercurial version (and the [branch 3.X](https://code.google.com/p/pyew/source/browse/?name=VERSION_3X)) instead of the versions available in the Downloads section.
+NOTE: It's highly recommended to always use the GitHub version (and the [branch 3.X](https://github.com/joxeankoret/pyew/tree/VERSION_3X)) instead of the versions available in the Downloads section.
 
 ChangeLog:
 
